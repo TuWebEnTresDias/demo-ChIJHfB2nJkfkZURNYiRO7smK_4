@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirador Food & Drinks | Tandil</title>
+    <meta name="description" content="Mirador Food & Drinks - El mejor lugar para disfrutar de comida y bebidas con vista en Tandil. Café, comidas, coctelería y más.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header__container">
+            <a href="#" class="header__logo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKKXroKCpVDwFvtnZ0gLUtz45CoRPbyk2uQzJCTJlUzUwq3u7c0oDO78Y&s=10" alt="Mirador Food & Drinks" class="header__logo-img">
+                <span class="header__logo-text">MIRADOR</span>
+            </a>
+            
+            <nav class="header__nav" id="nav">
+                <ul class="header__nav-list">
+                    <li><a href="#hero" class="header__nav-link">Inicio</a></li>
+                    <li><a href="#about" class="header__nav-link">Nosotros</a></li>
+                    <li><a href="#menu" class="header__nav-link">Menú</a></li>
+                    <li><a href="#gallery" class="header__nav-link">Galería</a></li>
+                    <li><a href="#moments" class="header__nav-link">Momentos</a></li>
+                    <li><a href="#contact" class="header__nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header__actions">
+                <a href="https://wa.me/5492494052646?text=Hola! Quiero hacer una consulta" class="btn btn--primary header__cta">
+                    <i class="fab fa-whatsapp"></i>
+                    Reservar
+                </a>
+                
+                <button class="header__menu-btn" id="menuBtn" aria-label="Menú móvil">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWni1PA0Hf2ORtfZg8wZJ6IR3qYm5WjIm2GR4t2FNyDhQ89myZw3vL4EtECbJ2t-k3T53oxiWd624JPHLPDh_X62H5Bh7O2y8T1g3uudoa4OO97B_1arjjft_GTGE5cCrxJvm-B3=s1360-w1360-h1020-rw" alt="Mirador Food & Drinks - Vista" class="hero__bg-img">
+            <div class="hero__overlay"></div>
+        </div>
+        
+        <div class="hero__content container">
+            <div class="hero__text">
+                <h1 class="hero__title">DONDE LA <span class="highlight">VISTA</span> SE SABOREA</h1>
+                <p class="hero__subtitle">Un mirador en la sierra donde la madera abraza, la brisa acaricia y cada bocado cuenta una historia. Comida, bebida y paisaje en armonía.</p>
+                
+                <div class="hero__cta">
+                    <a href="#menu" class="btn btn--primary btn--lg">
+                        Ver Menú
+                        <i class="fas fa-arrow-down"></i>
+                    </a>
+                    <a href="https://wa.me/5492494052646?text=Hola! Quiero reservar una mesa" class="btn btn--secondary btn--lg">
+                        Reservar Mesa
+                    </a>
+                </div>
+                
+                <div class="hero__rating">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span>4.2 ★ basado en 2019 reseñas</span>
+                </div>
+            </div>
+            
+            <div class="hero__image">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlthForATlWeLsQ0DZCZrjFrAUq_7YxyKeM17J8fW5TBsX4bAn-Pn7KiMBSSPDwUtQQH5XqewJ_s0uEbul8HxZyiSYXfwaz6UvVCy-MpFioDFE7T-4uQpH_R1DxqXYmkWQ8InFL1p9CIQp3=s1360-w1360-h1020-rw" alt="Mesa preparada en Mirador" class="hero__image-img">
+            </div>
+        </div>
+        
+        <div class="hero__scroll">
+            <a href="#about" class="hero__scroll-btn">
+                <span>Descubrí más</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Nuestra Esencia</span>
+                <h2 class="section__title">Más que un café, una <span class="highlight">experiencia</span></h2>
+                <p class="section__subtitle">En el corazón de Tandil, Mirador es el punto donde la naturaleza se encuentra con la gastronomía. Un espacio pensado para disfrutar cada momento.</p>
+            </div>
+            
+            <div class="about__features">
+                <div class="about__feature">
+                    <div class="about__feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="about__feature-title">Vistas Únicas</h3>
+                    <p class="about__feature-text">Terraza con panorámica de la sierra tandilense. Cada mesa es un mirador diferente.</p>
+                </div>
+                
+                <div class="about__feature">
+                    <div class="about__feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3 class="about__feature-title">Hecho con Amor</h3>
+                    <p class="about__feature-text">Cada plato preparado con ingredientes frescos y la dedicación que merece tu momento especial.</p>
+                </div>
+                
+                <div class="about__feature">
+                    <div class="about__feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="about__feature-title">Ambiente Cálido</h3>
+                    <p class="about__feature-text">Madera natural, iluminación cálida y atención personalizada. Un refugio de la ciudad.</p>
+                </div>
+            </div>
+            
+            <div class="about__story">
+                <div class="about__story-content">
+                    <span class="section__tag">Nuestra Historia</span>
+                    <h3 class="about__story-title">De la montaña a tu mesa</h3>
+                    <p class="about__story-text">Mirador nació del sueño de crear un espacio donde la gente pudiera desconectarse de la rutina y reconectarse con lo esencial. Ubicado en una de las zonas más pintorescas de Tandil, nuestro local combina la arquitectura rústica de tronco con un diseño contemporáneo que respeta la naturaleza.</p>
+                    <p class="about__story-text">Cada detalle, desde la selección de la madera hasta la carta de cócteles, está pensado para ofrecerte una experiencia completa: buena comida, bebidas de autor y vistas que te roban el aliento.</p>
+                </div>
+                <div class="about__story-image">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJIH_1wpRo5lyWNsmFYuCiAKKpVHEKy1gFQyX3GA2tXY8MQ6cxl1WjULtI8S2zYyHYwHnX_6VvVEolOlO2SzJKxgtXmg0elv-5gG8Oq_YT5tI89673ycCHc3RFjXXBhW4uEmBWKn9xLu8=s1360-w1360-h1020-rw" alt="Escaleras de acceso a Mirador" class="about__story-img">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Menu Section -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Nuestra Carta</span>
+                <h2 class="section__title">Sabores que <span class="highlight">enamoran</span></h2>
+                <p class="section__subtitle">Desde clásicos reconfortantes hasta creaciones de autor, cada plato está pensado para complementar tu experiencia en el mirador.</p>
+            </div>
+            
+            <!-- Menu Tabs -->
+            <div class="menu__tabs">
+                <button class="menu__tab active" data-tab="picar">Para Picar</button>
+                <button class="menu__tab" data-tab="principales">Principales</button>
+                <button class="menu__tab" data-tab="pizzas">Pizzas</button>
+                <button class="menu__tab" data-tab="postres">Postres</button>
+                <button class="menu__tab" data-tab="cafe">Cafetería</button>
+                <button class="menu__tab" data-tab="cocteleria">Coctelería</button>
+            </div>
+            
+            <!-- Menu Content -->
+            <div class="menu__content">
+                <!-- Para Picar -->
+                <div class="menu__category active" id="picar">
+                    <div class="menu__category-header">
+                        <h3 class="menu__category-title">Para Picar</h3>
+                        <p class="menu__category-desc">El comienzo perfecto para compartir</p>
+                    </div>
+                    
+                    <div class="menu__grid">
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Tabla Tandilera</h4>
+                                <span class="menu__item-price">$26.000</span>
+                            </div>
+                            <p class="menu__item-desc">Selección de quesos y fiambres artesanales de Tandil. Perfecta para acompañar con un vino de la casa.</p>
+                            <div class="menu__item-tags">
+                                <span class="tag tag--recommendation">★ Recomendado</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Empanadas de Lomo</h4>
+                                <span class="menu__item-price">$9.900</span>
+                            </div>
+                            <p class="menu__item-desc">2 unidades de empanadas rellenas de lomo condimentado, masa casera y punto de horno perfecto.</p>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Papas Argentas</h4>
+                                <span class="menu__item-price">$14.900</span>
+                            </div>
+                            <p class="menu__item-desc">Crujientes papas fritas con crema de quesos, cebolla, morrón y generosa porción de lomo desmenuzado.</p>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Rabas en Tempura</h4>
+                                <span class="menu__item-price">$20.400</span>
+                            </div>
+                            <p class="menu__item-desc">Aros de calamar bañados en una ligera cobertura de tempura, crujientes y dorados.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Principales -->
+                <div class="menu__category" id="principales">
+                    <div class="menu__category-header">
+                        <h3 class="menu__category-title">Platos Principales</h3>
+                        <p class="menu__category-desc">Porciones abundantes para disfrutar con calma</p>
+                    </div>
+                    
+                    <div class="menu__grid">
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Milanesa Napolitana</h4>
+                                <span class="menu__item-price">$44.000</span>
+                            </div>
+                            <p class="menu__item-desc">Generosa milanesa (pollo o ternera) cubierta con salsa fileto, muzzarella gratinada y orégano. Viene con papas fritas y ensalada.</p>
+                            <div class="menu__item-tags">
+                                <span class="tag tag--recommendation">★ Recomendado</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Costillitas de Cerdo</h4>
+                                <span class="menu__item-price">$26.400</span>
+                            </div>
+                            <p class="menu__item-desc">Costillitas laqueadas a la barbacoa con nuestra salsa secreta, servidas con papas fritas crujientes.</p>
+                            <div class="menu__item-tags">
+                                <span class="tag tag--recommendation">★ Recomendado</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Canelones de Cordero</h4>
+                                <span class="menu__item-price">$26.400</span>
+                            </div>
+                            <p class="menu__item-desc">Delicados canelones rellenos de cordero,可以选择 salsa fileto, crema o mixta.</p>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Bife de Chorizo</h4>
+                                <span class="menu__item-price">$29.200</span>
+                            </div>
+                            <p class="menu__item-desc">Corte generoso de bife de chorizo, jugoso y sabrozo, con papas fritas o ensalada a elección.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pizzas -->
+                <div class="menu__category" id="pizzas">
+                    <div class="menu__category-header">
+                        <h3 class="menu__category-title">Pizzas</h3>
+                        <p class="menu__category-desc">Masa artesanal, horno a leña</p>
+                    </div>
+                    
+                    <div class="menu__grid">
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Pizza Especial</h4>
+                                <span class="menu__item-price">$27.400</span>
+                            </div>
+                            <p class="menu__item-desc">Muzzarella, jamón cocido y morrón en aceite. Nuestra especialidad de la casa.</p>
+                            <div class="menu__item-tags">
+                                <span class="tag tag--recommendation">★ Recomendado</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Pizza 4 Quesos</h4>
+                                <span class="menu__item-price">$28.500</span>
+                            </div>
+                            <p class="menu__item-desc">Muzzarella, roquefort, provolone y sardo. Una explosión de sabores para los amantes del queso.</p>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Barrigona</h4>
+                                <span class="menu__item-price">$28.500</span>
+                            </div>
+                            <p class="menu__item-desc">Muzzarella, panceta crocante y huevo frito. 4 unidades generosas para compartir.</p>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Fugazzeta</h4>
+                                <span class="menu__item-price">$27.400</span>
+                            </div>
+                            <p class="menu__item-desc">Cebolla caramelizada sobre muzzarella, con un toque de orégano. Simple y deliciosa.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Postres -->
+                <div class="menu__category" id="postres">
+                    <div class="menu__category-header">
+                        <h3 class="menu__category-title">Postres</h3>
+                        <p class="menu__category-desc">El final dulce que mereces</p>
+                    </div>
+                    
+                    <div class="menu__grid">
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Chocotorta</h4>
+                                <span class="menu__item-price">$9.800</span>
+                            </div>
+                            <p class="menu__item-desc">Clásica chocotorta con crema de queso y dulce de leche, capas de galletitas de chocolate.</p>
+                            <div class="menu__item-tags">
+                                <span class="tag tag--recommendation">★ Recomendado</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Lingote del Bosque</h4>
+                                <span class="menu__item-price">$9.800</span>
+                            </div>
+                            <p class="menu__item-desc">Delicada mousse de chocolate con sabores bosque, sobre base de galleta crocante.</p>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Cheesecake</h4>
+                                <span class="menu__item-price">$9.800</span>
+                            </div>
+                            <p class="menu__item-desc">Torta de queso cremosa con compota de frutos rojos casera.</p>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Brownie con Helado</h4>
+                                <span class="menu__item-price">$9.800</span>
+                            </div>
+                            <p class="menu__item-desc">Brownie tibio de chocolate amargo con helado de americana y frutos rojos.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cafetería -->
+                <div class="menu__category" id="cafe">
+                    <div class="menu__category-header">
+                        <h3 class="menu__category-title">Cafetería</h3>
+                        <p class="menu__category-desc">Granos seleccionados, preparación perfecta</p>
+                    </div>
+                    
+                    <div class="menu__grid">
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Affogato</h4>
+                                <span class="menu__item-price">$5.500</span>
+                            </div>
+                            <p class="menu__item-desc">Crema helada de vainilla con doble extracción de espresso y nueces crocantes.</p>
+                            <div class="menu__item-tags">
+                                <span class="tag tag--recommendation">★ Recomendado</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Cappuccino Baileys</h4>
+                                <span class="menu__item-price">$5.800</span>
+                            </div>
+                            <p class="menu__item-desc">Nuestro cappuccino clásico con un toque de licor Baileys para un capuchino especial.</p>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Tostado Tandilero</h4>
+                                <span class="menu__item-price">$9.800</span>
+                            </div>
+                            <p class="menu__item-desc">Pan de campo tostado con queso gouda derretido y jamón natural. Un clásico local.</p>
+                            <div class="menu__item-tags">
+                                <span class="tag tag--recommendation">★ Recomendado</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Merienda Mirador</h4>
+                                <span class="menu__item-price">$24.200</span>
+                            </div>
+                            <p class="menu__item-desc">Para 2 personas: cafés o tés, jugos, medialunas, tostadas con mermelada casera y frutas de estación.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Coctelería -->
+                <div class="menu__category" id="cocteleria">
+                    <div class="menu__category-header">
+                        <h3 class="menu__category-title">Coctelería</h3>
+                        <p class="menu__category-desc">Tragos de autor para disfrutar con vista</p>
+                    </div>
+                    
+                    <div class="menu__grid">
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Aperol Spritz</h4>
+                                <span class="menu__item-price">$7.990</span>
+                            </div>
+                            <p class="menu__item-desc">El clásico aperitivo italiano con Aperol, Cinzano To-Spritz y soda. Refrescante y elegante.</p>
+                            <div class="menu__item-tags">
+                                <span class="tag tag--recommendation">★ Recomendado</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Serrano</h4>
+                                <span class="menu__item-price">$8.300</span>
+                            </div>
+                            <p class="menu__item-desc">Gin Campo con reducción de frutillas al malbec, limón y tónica. Nuestro trago insignia.</p>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Campo de Lavanda</h4>
+                                <span class="menu__item-price">$9.400</span>
+                            </div>
+                            <p class="menu__item-desc">Gin Campo con cordial de frambuesas, limón y lavanda. Floral y sofisticado.</p>
+                        </div>
+                        
+                        <div class="menu__item">
+                            <div class="menu__item-header">
+                                <h4 class="menu__item-name">Pisco Sour</h4>
+                                <span class="menu__item-price">$8.800</span>
+                            </div>
+                            <p class="menu__item-desc">Pisco, limón, almíbar, clara de huevo montada y bitter. El equilibrio perfecto entre ácido y dulce.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu__cta">
+                <p class="menu__cta-text">¿Querés ver el menú completo o hacer un pedido?</p>
+                <a href="https://wa.me/5492494052646?text=Hola! Quiero ver el menú completo o hacer un pedido" class="btn btn--primary btn--lg">
+                    <i class="fab fa-whatsapp"></i>
+                    Consultar Menú Completo
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Featured Dish -->
+    <section class="featured section" id="featured">
+        <div class="container">
+            <div class="featured__content">
+                <div class="featured__text">
+                    <span class="section__tag">Plato Estrella</span>
+                    <h2 class="featured__title">La Milanesa Napolitana de Mirador</h2>
+                    <p class="featured__desc">Una leyenda local. Nuestra milanesa napolitana no es para débiles: es una generosa porción de carne empanizada, cubierta con nuestra salsa fileto casera, muzzarella gratinada al punto perfecto y orégano fresco. Servida con papas fritas crujientes y ensalada mixta.</p>
+                    <p class="featured__quote">"Es tan abundante que dos personas la comparten con dificultad. Como dice la carta: es para compartir, y confirmamos que se DEBE compartir."</p>
+                    
+                    <div class="featured__details">
+                        <div class="featured__detail">
+                            <span class="featured__detail-label">Precio</span>
+                            <span class="featured__detail-value">$44.000</span>
+                        </div>
+                        <div class="featured__detail">
+                            <span class="featured__detail-label">Porción</span>
+                            <span class="featured__detail-value">Para compartir</span>
+                        </div>
+                        <div class="featured__detail">
+                            <span class="featured__detail-label">Incluye</span>
+                            <span class="featured__detail-value">Papas + Ensalada</span>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/5492494052646?text=Hola! Quiero pedir la Milanesa Napolitana para llevar" class="btn btn--primary btn--lg">
+                        <i class="fab fa-whatsapp"></i>
+                        Pedir Ahora
+                    </a>
+                </div>
+                
+                <div class="featured__image">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmHC6miWzNraXY58CoOinFtZzf__n6K5HWsnphllSy_zHI06CdNY2E_LgFyGwhkOAYLmWXEYKZGb29TWP2CfKw3hUEO6mnwTDm9xdWmoUiwDRTSEzAT4BrM6oTHkosnbPkhcM4Xw=s1360-w1360-h1020-rw" alt="Milanesa Napolitana en Mirador" class="featured__img">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Nuestros Espacios</span>
+                <h2 class="section__title">Momentos que <span class="highlight">capturan</span></h2>
+                <p class="section__subtitle">Así se vive Mirador: comida deliciosa, ambiente cálido y vistas que te roban el aliento.</p>
+            </div>
+            
+            <div class="gallery__grid">
+                <div class="gallery__item gallery__item--large">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJ-WXLxrLh78Y3ZcJf4moBYiZV32BwlmoKjK6hyNKo0ODKdwBJ486s11R57XMsJzFgEbwIg7mkSicdZbHmZr7LP6GJLwZPu6znvsdlgO4QFayULysJoH2HI7H4vgt9zIzhaydg=s1360-w1360-h1020-rw" alt="Vista exterior de Mirador" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <span class="gallery__caption">Vista exterior del Mirador</span>
+                    </div>
+                </div>
+                
+                <div class="gallery__item">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRVVp2bhrdgFeREPnUPGt3MgD6XqaC-Wm2EaXwXAvwsGtxHJ4GqoV3nmBQAOiA4sfk8GSmJ3lcAVAj67SI2Wflso8k-ZAHMNi6jEiiYhQzaMqzgBGjC3s9XMpUJE9ZNhlUW3vGrQ=s1360-w1360-h1020-rw" alt="Mesas afuera bajo sombrillas" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <span class="gallery__caption">Terraza con sombrilla</span>
+                    </div>
+                </div>
+                
+                <div class="gallery__item">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlgrXaQny-zT2F1PDXG436rnmMZ4fXpfqEcrO-JOXQxaGrJZYmXTYRHXpUVODhTITSosE4U3C13OgOlbOimAI2auXH8xSZXlqxHUG-jDgeCJoFz0anq1MZk9E7QF2cD1SkNT7WKt2WArip1=s1360-w1360-h1020-rw" alt="Coctel rosa especial" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <span class="gallery__caption">Coctel de la casa</span>
+                    </div>
+                </div>
+                
+                <div class="gallery__item">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkoOiQLEOn2fl9MYT2KyE1g2GygwDkrLwDEWOrJzn_ljhtN-Tk306aecIlfTMXhhIdEiDvY4mnwqlKxX_o6F_vpJGVWpX5Uw4QuWEzsZkPdfSBvHEwY6tLgJ-rlHjoE-3QbiAl2KA=s1360-w1360-h1020-rw" alt="Personas disfrutando de la comida" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <span class="gallery__caption">Momentos compartidos</span>
+                    </div>
+                </div>
+                
+                <div class="gallery__item gallery__item--large">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlAETBBvRR3G_jXJhfQdo68Hid1CzZC7J9sNPxIyNm4mH_y6IH-a_Rq-TvJIAkCCAd-KOkJm9Bi5bJuyq17PlnjoHkAjr3_988T_XhpxBbQQyL0WT5lakp1SJ4SGzojgcqkwywtx8iP_z4b=s1360-w1360-h1020-rw" alt="Empanadas caseras" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <span class="gallery__caption">Empanadas artesanales</span>
+                    </div>
+                </div>
+                
+                <div class="gallery__item">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDByNKcqjAsyYW2_9stlJPili4nEhzas3RAdifARHxDJuQ_1ogm6QpKB4uEJm-nsxpDbwKs0P20WT2sDKayiQ2ucpUYNNV_dYbGYd4FAo03328Ib7UkenFAXRXOBWiq3CYpaToMT2AShfX=s1360-w1360-h1020-rw" alt="Cerveza artesanal" class="gallery__img" loading="lazy">
+                    <div class="gallery__overlay">
+                        <span class="gallery__caption">Cervezas artesanales</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Lo que dicen</span>
+                <h2 class="section__title">Opiniones de nuestros <span class="highlight">visitantes</span></h2>
+                <div class="testimonials__rating">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span>4.2 basado en 2019 reseñas de Google</span>
+                </div>
+            </div>
+            
+            <div class="testimonials__grid">
+                <div class="testimonial">
+                    <div class="testimonial__header">
+                        <div class="testimonial__avatar">M</div>
+                        <div class="testimonial__info">
+                            <h4 class="testimonial__name">María G.</h4>
+                            <span class="testimonial__date">Hace 2 semanas</span>
+                        </div>
+                        <div class="testimonial__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial__text">Vinimos de escapada por Pascuas y fue la mejor decisión. Comimos panzotti de calabaza y canelones de cordero, todo riquísimo. More nos atendió, un dulce de leche, súper atenta y cálida. ¡Gracias por permitirnos comer en un lugar tan lindo!</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial__header">
+                        <div class="testimonial__avatar">L</div>
+                        <div class="testimonial__info">
+                            <h4 class="testimonial__name">Lucas M.</h4>
+                            <span class="testimonial__date">Hace 1 mes</span>
+                        </div>
+                        <div class="testimonial__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial__text">Hermoso lugar! Las vistas son muy lindas y la comida es riquísima. Pedimos empanadas de lomo y la atención fue rápida y muy amable. El lugar es precioso, divino y con una vista espectacular. ¡Recomiendo mucho!</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial__header">
+                        <div class="testimonial__avatar">A</div>
+                        <div class="testimonial__info">
+                            <h4 class="testimonial__name">Ana P.</h4>
+                            <span class="testimonial__date">Hace 3 meses</span>
+                        </div>
+                        <div class="testimonial__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial__text">Excelente servicio. Muy amable en la atención, para comer tenés lugar adentro o bien afuera techado. La comida rica, los fideos del plato infantil son muy abundantes. Muy buena relación precio calidad. ¡Volveremos!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Moments Section -->
+    <section class="moments section" id="moments">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Momentos</span>
+                <h2 class="section__title">Elegí tu <span class="highlight">momento</span></h2>
+                <p class="section__subtitle">Cada momento del día tiene su encanto en Mirador. Encontrá el que más te guste.</p>
+            </div>
+            
+            <div class="moments__grid">
+                <div class="moment">
+                    <div class="moment__image">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmus7LhyhcczJNp7yBNabVzUTJZmkO3gMSluh_NetNEYwrGZYqeHNA19zKiGOIwzF_eatH8NizWG9iaREsPkp3b49UEzJOfFtRX6u9JP1hGRt4YKF0y9Ne9XagzH46H8XG8LEFUNExWgrfS=s1360-w1360-h1020-rw" alt="Desayuno en Mirador" class="moment__img" loading="lazy">
+                    </div>
+                    <div class="moment__content">
+                        <span class="moment__time">Mañana</span>
+                        <h3 class="moment__title">El Desayuno con Vista</h3>
+                        <p class="moment__desc">Comenzá el día con café de especialidad, medialunas recién horneadas y la brisa fresca de la sierra. Nuestras meriendas para dos son perfectas para parejas o amigos.</p>
+                        <div class="moment__hours">
+                            <i class="far fa-clock"></i>
+                            <span>Miércoles a Domingo, 11:00 - 14:00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="moment">
+                    <div class="moment__image">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn13ZfM49n3RC6R8pqnMDzaD-8CuP7MRN7nOT7vOhM3WZEadHe2Nb1Y3jJl-V98_lEMmjYqs4_Uj60bzNBwONL0GGan2gT3ryjX3XCSqkLVcOfin8H8uuwFhtKv8ApeH7wrKQJy=s1360-w1360-h1020-rw" alt="Almuerzo en Mirador" class="moment__img" loading="lazy">
+                    </div>
+                    <div class="moment__content">
+                        <span class="moment__time">Mediodía</span>
+                        <h3 class="moment__title">El Almuerzo Familiar</h3>
+                        <p class="moment__desc">Platos abundantes para compartir, desde pastas caseras hasta carnes a la parrilla. El menú infantil tiene porciones generosas para los más chicos.</p>
+                        <div class="moment__hours">
+                            <i class="far fa-clock"></i>
+                            <span>Miércoles a Domingo, 12:00 - 16:00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="moment">
+                    <div class="moment__image">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkUfcIsm3FUTiVZxj-2G1dZ1hL2HA0_OAVgocT_nIlCPDtltqPv868-p8i-8Z-QAkWSuVrt3pfY_ShkqMD3P4RUdR2HQ_C-Z340XN8y55LlrS1Ig-QNp7gZo28cvTjFdM4PEM8bGA=s1360-w1360-h1020-rw" alt="Noche en Mirador" class="moment__img" loading="lazy">
+                    </div>
+                    <div class="moment__content">
+                        <span class="moment__time">Noche</span>
+                        <h3 class="moment__title">La Noche Especial</h3>
+                        <p class="moment__desc">Coctelería de autor, vinos seleccionados y la ciudad iluminada a tus pies. Perfecto para una cena romántica o una salida con amigos.</p>
+                        <div class="moment__hours">
+                            <i class="far fa-clock"></i>
+                            <span>Miércoles a Domingo, 19:00 - 00:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact__content">
+                <div class="contact__info">
+                    <span class="section__tag">Contacto</span>
+                    <h2 class="contact__title">Reservá tu <span class="highlight">experiencia</span></h2>
+                    <p class="contact__desc">¿Querés asegurar tu mesa? Reservá por WhatsApp o visitanos sin reserva. Estamos para_make tu visita inolvidable.</p>
+                    
+                    <div class="contact__details">
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact__detail-info">
+                                <h4>Ubicación</h4>
+                                <p>Dr. Saavedra Lamas 500, B7000 Tandil, Buenos Aires</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact__detail-info">
+                                <h4>WhatsApp</h4>
+                                <p>+54 9 2494 05-2646</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <i class="far fa-clock"></i>
+                            </div>
+                            <div class="contact__detail-info">
+                                <h4>Horarios</h4>
+                                <p>Miércoles a Domingo: 11:00 - 00:00</p>
+                                <p>Lunes y Martes: Cerrado</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="contact__detail-info">
+                                <h4>Instagram</h4>
+                                <p><a href="https://www.instagram.com/miradorcentral.ba" target="_blank">@miradorcentral.ba</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact__form-container">
+                    <form class="contact__form" id="contactForm">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Tu nombre</label>
+                            <input type="text" id="name" name="name" class="form__input" placeholder="Ej: María García" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="phone" class="form__label">Teléfono (opcional)</label>
+                            <input type="tel" id="phone" name="phone" class="form__input" placeholder="Ej: 11 1234 5678">
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="date" class="form__label">Fecha deseada</label>
+                            <input type="date" id="date" name="date" class="form__input" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="time" class="form__label">Horario preferido</label>
+                            <select id="time" name="time" class="form__input" required>
+                                <option value="">Seleccionar horario</option>
+                                <option value="11:00">11:00</option>
+                                <option value="12:00">12:00</option>
+                                <option value="13:00">13:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:00">18:00</option>
+                                <option value="19:00">19:00</option>
+                                <option value="20:00">20:00</option>
+                                <option value="21:00">21:00</option>
+                                <option value="22:00">22:00</option>
+                                <option value="23:00">23:00</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="guests" class="form__label">Cantidad de personas</label>
+                            <input type="number" id="guests" name="guests" class="form__input" placeholder="Ej: 4" min="1" max="20" required>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="message" class="form__label">Mensaje adicional (opcional)</label>
+                            <textarea id="message" name="message" class="form__input form__textarea" placeholder="¿Alguna petición especial? ¿Celebración?"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--lg btn--full">
+                            <i class="fab fa-whatsapp"></i>
+                            Reservar por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__map">
+            <iframe
+                src="https://maps.google.com/maps?q=Dr.+Saavedra+Lamas+500+Tandil+Buenos+Aires&output=embed"
+                width="100%"
+                height="350"
+                style="border:0;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
+        </div>
+        
+        <div class="footer__content">
+            <div class="container">
+                <div class="footer__grid">
+                    <div class="footer__brand">
+                        <a href="#" class="footer__logo">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKKXroKCpVDwFvtnZ0gLUtz45CoRPbyk2uQzJCTJlUzUwq3u7c0oDO78Y&s=10" alt="Mirador Food & Drinks" class="footer__logo-img">
+                            <span class="footer__logo-text">MIRADOR</span>
+                        </a>
+                        <p class="footer__desc">El mejor lugar para disfrutar de comida y bebidas con vista en Tandil. Un mirador donde la madera abraza y la brisa acaricia.</p>
+                        <div class="footer__social">
+                            <a href="https://www.instagram.com/miradorcentral.ba" target="_blank" class="footer__social-link" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/5492494052646" target="_blank" class="footer__social-link" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer__info">
+                        <h4 class="footer__title">Información</h4>
+                        <ul class="footer__list">
+                            <li><i class="fas fa-map-marker-alt"></i> Dr. Saavedra Lamas 500, Tandil</li>
+                            <li><i class="fab fa-whatsapp"></i> +54 9 2494 05-2646</li>
+                            <li><i class="far fa-clock"></i> Mié-Dom: 11:00 - 00:00</li>
+                            <li><i class="fas fa-calendar-times"></i> Lun-Mar: Cerrado</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__hours">
+                        <h4 class="footer__title">Horarios</h4>
+                        <ul class="footer__list">
+                            <li><span>Lunes</span> <span class="closed">Cerrado</span></li>
+                            <li><span>Martes</span> <span class="closed">Cerrado</span></li>
+                            <li><span>Miércoles</span> <span>11:00 - 00:00</span></li>
+                            <li><span>Jueves</span> <span>11:00 - 00:00</span></li>
+                            <li><span>Viernes</span> <span>11:00 - 00:00</span></li>
+                            <li><span>Sábado</span> <span>11:00 - 00:00</span></li>
+                            <li><span>Domingo</span> <span>11:00 - 00:00</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer__bottom">
+                    <p class="footer__copyright">&copy; 2026 Mirador Food & Drinks. Todos los derechos reservados.</p>
+                    <p class="footer__credit">Diseñado por <a href="https://tuweben3dias.com" target="_blank">tuweben3dias.com</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5492494052646?text=Hola! Quiero hacer una consulta" class="whatsapp-float" id="whatsappFloat" target="_blank" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-float__tooltip">¿Tenés dudas?</span>
+    </a>
+    
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__content">
+            <button class="mobile-menu__close" id="menuClose" aria-label="Cerrar menú">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <nav class="mobile-menu__nav">
+                <ul class="mobile-menu__list">
+                    <li><a href="#hero" class="mobile-menu__link">Inicio</a></li>
+                    <li><a href="#about" class="mobile-menu__link">Nosotros</a></li>
+                    <li><a href="#menu" class="mobile-menu__link">Menú</a></li>
+                    <li><a href="#gallery" class="mobile-menu__link">Galería</a></li>
+                    <li><a href="#moments" class="mobile-menu__link">Momentos</a></li>
+                    <li><a href="#contact" class="mobile-menu__link">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="mobile-menu__actions">
+                <a href="https://wa.me/5492494052646?text=Hola! Quiero reservar una mesa" class="btn btn--primary btn--lg btn--full">
+                    <i class="fab fa-whatsapp"></i>
+                    Reservar Mesa
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
