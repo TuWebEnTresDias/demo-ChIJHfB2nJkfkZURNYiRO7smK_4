@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'none'">
+<script src="site-security.js"></script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mirador Food & Drinks | Tandil</title>
@@ -738,7 +742,7 @@
                             </div>
                             <div class="contact__detail-info">
                                 <h4>Instagram</h4>
-                                <p><a href="https://www.instagram.com/miradorcentral.ba" target="_blank">@miradorcentral.ba</a></p>
+                                <p><a href="https://www.instagram.com/miradorcentral.ba" target="_blank" rel="noopener noreferrer">@miradorcentral.ba</a></p>
                             </div>
                         </div>
                     </div>
@@ -791,7 +795,7 @@
                             <textarea id="message" name="message" class="form__input form__textarea" placeholder="¿Alguna petición especial? ¿Celebración?"></textarea>
                         </div>
                         
-                        <button type="submit" class="btn btn--primary btn--lg btn--full">
+                        <button type="submit" class="btn btn--primary btn--lg btn--full" disabled data-security-submit>
                             <i class="fab fa-whatsapp"></i>
                             Reservar por WhatsApp
                         </button>
@@ -825,10 +829,10 @@
                         </a>
                         <p class="footer__desc">El mejor lugar para disfrutar de comida y bebidas con vista en Tandil. Un mirador donde la madera abraza y la brisa acaricia.</p>
                         <div class="footer__social">
-                            <a href="https://www.instagram.com/miradorcentral.ba" target="_blank" class="footer__social-link" aria-label="Instagram">
+                            <a href="https://www.instagram.com/miradorcentral.ba" target="_blank" class="footer__social-link" aria-label="Instagram" rel="noopener noreferrer">
                                 <i class="fab fa-instagram"></i>
                             </a>
-                            <a href="https://wa.me/5492494052646" target="_blank" class="footer__social-link" aria-label="WhatsApp">
+                            <a href="https://wa.me/5492494052646" target="_blank" class="footer__social-link" aria-label="WhatsApp" rel="noopener noreferrer">
                                 <i class="fab fa-whatsapp"></i>
                             </a>
                         </div>
@@ -860,14 +864,14 @@
                 
                 <div class="footer__bottom">
                     <p class="footer__copyright">&copy; 2026 Mirador Food & Drinks. Todos los derechos reservados.</p>
-                    <p class="footer__credit">Diseñado por <a href="https://tuweben3dias.com" target="_blank">tuweben3dias.com</a></p>
+                    <p class="footer__credit">Diseñado por <a href="https://tuweben3dias.com" target="_blank" rel="noopener noreferrer">tuweben3dias.com</a></p>
                 </div>
             </div>
         </div>
     </footer>
     
     <!-- WhatsApp Float Button -->
-    <a href="https://wa.me/5492494052646?text=Hola! Quiero hacer una consulta" class="whatsapp-float" id="whatsappFloat" target="_blank" aria-label="Contactar por WhatsApp">
+    <a href="https://wa.me/5492494052646?text=Hola! Quiero hacer una consulta" class="whatsapp-float" id="whatsappFloat" target="_blank" aria-label="Contactar por WhatsApp" rel="noopener noreferrer">
         <i class="fab fa-whatsapp"></i>
         <span class="whatsapp-float__tooltip">¿Tenés dudas?</span>
     </a>
@@ -899,6 +903,6 @@
         </div>
     </div>
     
-    <script src="script.js"></script>
+    <script data-site-script src="script.js"></script>
 </body>
 </html>
